@@ -2,11 +2,15 @@ import { motion } from 'framer-motion';
 import { SectionTitle } from '../ui/SectionTitle';
 import { PhotoCard } from '../ui/PhotoCard';
 
+import cuteImg from '../../assets/cute.jpeg';
+import cuteeeeImg from '../../assets/cuteeee.jpeg';
+import hahahaImg from '../../assets/hahaha.jpeg';
+import iLoveYouImg from '../../assets/i love you.jpeg';
 const photos = [
-  { id: 1, src: 'src/assets/cute.jpeg', tilt: -5, caption: 'Cutie!' },
-  { id: 2, src: 'src/assets/cuteeee.jpeg', tilt: 3, caption: 'Super Cute' },
-  { id: 3, src: 'src/assets/hahaha.jpeg', tilt: -2, caption: 'Haha 😝' },
-  { id: 4, src: 'src/assets/i love you.jpeg', tilt: 6, caption: 'Love u' },
+  { id: 1, src: cuteImg, tilt: -5, caption: 'Cutie!' },
+  { id: 2, src: cuteeeeImg, tilt: 3, caption: 'Super Cute' },
+  { id: 3, src: hahahaImg, tilt: -2, caption: 'Haha 😝' },
+  { id: 4, src: iLoveYouImg, tilt: 6, caption: 'Love u' },
 ];
 
 export const Gallery = () => {

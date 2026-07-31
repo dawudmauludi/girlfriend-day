@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion';
 import { PhotoCard } from '../ui/PhotoCard';
 import { Sticker } from '../ui/Sticker';
-
+import favoritePersonImg from '../../assets/favorite_person.jpeg';
 export const HeroSection = () => {
   return (
     <section className="min-h-screen flex flex-col items-center justify-center p-4 relative z-10 py-20">
@@ -14,7 +14,7 @@ export const HeroSection = () => {
           transition={{ duration: 0.8, type: "spring" }}
         >
           <PhotoCard 
-            src="src/assets/favorite_person.jpeg" 
+            src={favoritePersonImg} 
             alt="Us" 
             caption="My favorite person 💖"
             tilt={-2}

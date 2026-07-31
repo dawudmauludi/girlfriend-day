@@ -1,12 +1,15 @@
 import { motion } from 'framer-motion';
 import { SectionTitle } from '../ui/SectionTitle';
 
+import meetingImg from '../../assets/WhatsApp Image 2026-08-01 at 00.30.19.jpeg';
+import firstDateImg from '../../assets/first_date.jpeg';
+import foreverImg from '../../assets/forever.jpeg';
 const timelineData = [
   {
     id: 1,
     date: 'Our First Meeting',
     desc: 'The day I realized kamu adalah orang yang tepat.',
-    photo: 'src/assets/WhatsApp Image 2026-08-01 at 00.30.19.jpeg',
+    photo: meetingImg,
     icon: '☕',
     align: 'left'
   },
@@ -14,7 +17,7 @@ const timelineData = [
     id: 2,
     date: 'First Date',
     desc: 'So much laughter dan obrolan yang gak ada habisnya.',
-    photo: 'src/assets/first_date.jpeg',
+    photo: firstDateImg,
     icon: '🎬',
     align: 'right'
   },
@@ -22,7 +25,7 @@ const timelineData = [
     id: 3,
     date: 'Today & Forever',
     desc: 'Making beautiful memories bersamamu, now and always.',
-    photo: 'src/assets/forever.jpeg',
+    photo: foreverImg,
     icon: '💍',
     align: 'left'
   }

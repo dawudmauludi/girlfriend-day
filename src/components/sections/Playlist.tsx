@@ -3,6 +3,7 @@ import { motion } from 'framer-motion';
 import { SectionTitle } from '../ui/SectionTitle';
 import { FaPlay, FaPause, FaMusic } from 'react-icons/fa';
 
+import perfectMp3 from '../../assets/Ed Sheeran - Perfect.mp3';
 export const Playlist = () => {
   const [isPlaying, setIsPlaying] = useState(false);
   const [progress, setProgress] = useState(0);
@@ -50,7 +51,7 @@ export const Playlist = () => {
       {/* Audio Element */}
       <audio 
         ref={audioRef}
-        src="src/assets/Ed Sheeran - Perfect.mp3" 
+        src={perfectMp3} 
         onTimeUpdate={handleTimeUpdate}
         onLoadedMetadata={handleLoadedMetadata}
         onEnded={() => setIsPlaying(false)}
